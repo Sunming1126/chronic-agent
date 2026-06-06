@@ -1,0 +1,30 @@
+# LLM配置
+LLM_PROVIDER=zhipu  # 可选: openai, zhipu
+LLM_TEMPERATURE=0.7
+
+# OpenAI配置（如果使用OpenAI）
+OPENAI_API_KEY=your_openai_api_key_here
+OPENAI_MODEL=gpt-4-turbo-preview
+
+# 智谱AI配置（推荐，免费）
+ZHIPU_API_KEY=a38f141bbe9547a6a804adcd5819244b.OKhJqhFvHMw9yPdj
+ZHIPU_MODEL=glm-4  # 可选: glm-4, glm-4-plus, glm-4-flash
+
+# 数据库配置
+DATABASE_URL=sqlite:///./chronic_disease.db
+
+# 向量数据库配置
+CHROMA_PERSIST_DIRECTORY=./chroma_db
+
+# 应用配置
+APP_NAME=慢病管理AI智能体
+APP_VERSION=1.0.0
+DEBUG=True
+LOG_LEVEL=INFO
+
+# CORS配置
+CORS_ORIGINS=["http://localhost:5173", "http://localhost:3000"]
+
+# Agent配置
+AGENT_MAX_ITERATIONS=10
+AGENT_VERBOSE=True

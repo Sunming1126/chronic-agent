@@ -1,0 +1,17 @@
+Collecting minio
+  Downloading minio-7.2.20-py3-none-any.whl.metadata (6.5 kB)
+Requirement already satisfied: argon2-cffi in d:\users\kevin\anaconda3\lib\site-packages (from minio) (21.3.0)
+Requirement already satisfied: certifi in d:\users\kevin\anaconda3\lib\site-packages (from minio) (2024.6.2)
+Collecting pycryptodome (from minio)
+  Downloading pycryptodome-3.23.0-cp37-abi3-win_amd64.whl.metadata (3.5 kB)
+Requirement already satisfied: typing-extensions in d:\users\kevin\anaconda3\lib\site-packages (from minio) (4.15.0)
+Requirement already satisfied: urllib3 in d:\users\kevin\anaconda3\lib\site-packages (from minio) (2.0.7)
+Requirement already satisfied: argon2-cffi-bindings in d:\users\kevin\anaconda3\lib\site-packages (from argon2-cffi->minio) (21.2.0)
+Requirement already satisfied: cffi>=1.0.1 in d:\users\kevin\anaconda3\lib\site-packages (from argon2-cffi-bindings->argon2-cffi->minio) (1.16.0)
+Requirement already satisfied: pycparser in d:\users\kevin\anaconda3\lib\site-packages (from cffi>=1.0.1->argon2-cffi-bindings->argon2-cffi->minio) (2.21)
+Downloading minio-7.2.20-py3-none-any.whl (93 kB)
+   ---------------------------------------- 93.8/93.8 kB 355.4 kB/s eta 0:00:00
+Downloading pycryptodome-3.23.0-cp37-abi3-win_amd64.whl (1.8 MB)
+   ---------------------------------------- 1.8/1.8 MB 2.6 MB/s eta 0:00:00
+Installing collected packages: pycryptodome, minio
+Successfully installed minio-7.2.20 pycryptodome-3.23.0

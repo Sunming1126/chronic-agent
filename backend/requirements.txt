@@ -1,0 +1,65 @@
+# Web框架
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# AI & LangChain
+langchain==0.1.4
+langchain-openai==0.0.5
+langchain-community==0.0.16
+openai==1.10.0
+
+# 向量数据库
+chromadb==0.4.22
+
+# 数据库
+sqlalchemy==2.0.25
+alembic==1.13.1
+psycopg2-binary==2.9.9
+cryptography==41.0.7
+
+# 数据处理
+pydantic==2.5.3
+pydantic-settings==2.1.0
+python-dotenv==1.0.0
+
+# 工具库
+pandas==2.2.0
+numpy==1.26.3
+python-dateutil==2.8.2
+
+# HTTP客户端
+httpx==0.26.0
+requests==2.31.0
+
+# 日志
+loguru==0.7.2
+
+# 认证
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# OCR
+tencentcloud-sdk-python-ocr>=3.0.1100
+PyMuPDF>=1.24.0
+
+# 语音外呼 & ASR
+tencentcloud-sdk-python-ccc>=3.0.1100
+tencentcloud-sdk-python-asr>=3.0.1100
+websockets>=12.0
+
+# 调度器
+apscheduler==3.10.4
+
+# Excel
+openpyxl>=3.1.0
+
+# 对象存储
+minio>=7.2.0
+
+# TTS 语音合成
+edge-tts>=6.1.0
+
+# 其他
+tiktoken==0.5.2
+tenacity==8.2.3

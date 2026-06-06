@@ -1,0 +1,422 @@
+/**
+ * 随智AI Design System - Element Plus Global Overrides
+ * Palette: Warm Orange #F97316 / Accent Purple #A855F7 / Text #2D1B4E
+ */
+
+/* ========== CSS Variables Override ========== */
+:root {
+  --ho-primary: #F97316;
+  --ho-primary-dark: #E8590C;
+  --ho-primary-light: #FFF7ED;
+  --ho-accent: #A855F7;
+  --ho-accent-light: #F3E8FF;
+  --ho-text: #2D1B4E;
+  --ho-text-secondary: #5B4A6A;
+  --ho-text-muted: #8A7B9A;
+  --ho-bg: #F9F7F4;
+  --ho-card: #FFFFFF;
+  --ho-border: #E8E0F0;
+  --ho-border-light: #F3EDE6;
+  --ho-success: #16A34A;
+  --ho-danger: #DC2626;
+  --ho-warning: #D97706;
+  --ho-info: #2563EB;
+  --ho-radius: 10px;
+  --ho-radius-lg: 14px;
+}
+
+/* ========== Element Plus Theme ========== */
+:root {
+  --el-color-primary: #F97316;
+  --el-color-primary-light-3: #FB923C;
+  --el-color-primary-light-5: #FDBA74;
+  --el-color-primary-light-7: #FED7AA;
+  --el-color-primary-light-8: #FFEDD5;
+  --el-color-primary-light-9: #FFF7ED;
+  --el-color-primary-dark-2: #E8590C;
+
+  --el-color-success: #16A34A;
+  --el-color-success-light-3: #22C55E;
+  --el-color-success-light-5: #4ADE80;
+  --el-color-success-light-7: #86EFAC;
+  --el-color-success-light-8: #BBF7D0;
+  --el-color-success-light-9: #F0FDF4;
+
+  --el-color-warning: #D97706;
+  --el-color-warning-light-3: #F59E0B;
+  --el-color-warning-light-5: #FBBF24;
+  --el-color-warning-light-7: #FDE68A;
+  --el-color-warning-light-8: #FEF3C7;
+  --el-color-warning-light-9: #FFFBEB;
+
+  --el-color-danger: #DC2626;
+  --el-color-danger-light-3: #EF4444;
+  --el-color-danger-light-5: #F87171;
+  --el-color-danger-light-7: #FCA5A5;
+  --el-color-danger-light-8: #FECACA;
+  --el-color-danger-light-9: #FEF2F2;
+
+  --el-color-info: #8A7B9A;
+  --el-color-info-light-3: #A89BB5;
+  --el-color-info-light-5: #C4B8D4;
+  --el-color-info-light-7: #DDD4E8;
+  --el-color-info-light-8: #EBE5F2;
+  --el-color-info-light-9: #F5F2F8;
+
+  --el-text-color-primary: #2D1B4E;
+  --el-text-color-regular: #5B4A6A;
+  --el-text-color-secondary: #8A7B9A;
+  --el-text-color-placeholder: #C4B8D4;
+
+  --el-border-color: #E8E0F0;
+  --el-border-color-light: #F0EAF6;
+  --el-border-color-lighter: #F5F2F8;
+  --el-border-color-extra-light: #FAF8FC;
+
+  --el-fill-color-blank: #FFFFFF;
+  --el-fill-color-light: #F9F7F4;
+  --el-fill-color-lighter: #FAFAF8;
+  --el-fill-color-extra-light: #FDFCFB;
+
+  --el-bg-color: #F9F7F4;
+  --el-bg-color-page: #F9F7F4;
+
+  --el-border-radius-base: 8px;
+  --el-border-radius-small: 6px;
+  --el-border-radius-round: 20px;
+
+  --el-font-family: 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* ========== 全局基准 ========== */
+body {
+  font-size: 13px;
+  color: var(--ho-text);
+}
+
+/* ========== 表格 ========== */
+.el-table th.el-table__cell {
+  padding: 8px 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ho-text-secondary);
+  background-color: #FAF8F5 !important;
+}
+
+.el-table td.el-table__cell {
+  padding: 6px 0;
+  font-size: 13px;
+  color: var(--ho-text);
+}
+
+.el-table--striped .el-table__body tr.el-table__row--striped td.el-table__cell {
+  background-color: #FDFCFA;
+}
+
+.el-table--border .el-table__inner-wrapper::after,
+.el-table--border::before,
+.el-table--border::after {
+  background-color: var(--ho-border);
+}
+
+.el-table .el-table__row:hover > td.el-table__cell {
+  background-color: #FFF7ED !important;
+}
+
+/* ========== 卡片 ========== */
+.el-card {
+  border-radius: var(--ho-radius-lg);
+  border: 1px solid var(--ho-border);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+}
+
+.el-card__body {
+  padding: 16px;
+}
+
+.el-card__header {
+  padding: 14px 16px;
+  border-bottom-color: var(--ho-border);
+}
+
+/* ========== 表单 ========== */
+.el-form-item {
+  margin-bottom: 16px;
+}
+
+.el-form--inline .el-form-item {
+  margin-bottom: 10px;
+  margin-right: 14px;
+}
+
+/* ========== 输入框 ========== */
+.el-input__wrapper {
+  border-radius: var(--ho-radius);
+  box-shadow: 0 0 0 1px var(--ho-border) inset;
+  transition: all 0.25s ease;
+}
+
+.el-input__wrapper:hover {
+  box-shadow: 0 0 0 1px #D4C8E8 inset;
+}
+
+.el-input__wrapper.is-focus {
+  box-shadow: 0 0 0 1px var(--ho-primary) inset, 0 0 0 3px rgba(249, 115, 22, 0.1);
+}
+
+.el-input__inner {
+  font-size: 13px;
+  color: var(--ho-text);
+}
+
+.el-select .el-input__inner {
+  font-size: 13px;
+}
+
+/* ========== 按钮 ========== */
+.el-button {
+  font-size: 13px;
+  border-radius: var(--ho-radius);
+  font-weight: 500;
+}
+
+.el-button--primary {
+  background: linear-gradient(90deg, #F97316, #E8590C);
+  border: none;
+  color: #fff !important;
+  box-shadow: 0 2px 8px rgba(249, 115, 22, 0.25);
+}
+
+.el-button--primary:hover,
+.el-button--primary:focus {
+  background: linear-gradient(90deg, #FB923C, #F97316);
+  color: #fff !important;
+  box-shadow: 0 4px 12px rgba(249, 115, 22, 0.35);
+}
+
+.el-button--success {
+  color: #fff !important;
+}
+
+.el-button--warning {
+  color: #fff !important;
+}
+
+.el-button--danger {
+  color: #fff !important;
+}
+
+.el-button--info {
+  color: #fff !important;
+}
+
+/* plain 按钮不强制白色，恢复各自主题色 */
+.el-button--primary.is-plain { color: var(--ho-primary) !important; background: var(--ho-primary-light) !important; border: 1px solid var(--ho-primary) !important; box-shadow: none !important; }
+.el-button--success.is-plain { color: var(--ho-success) !important; }
+.el-button--warning.is-plain { color: var(--ho-warning) !important; }
+.el-button--danger.is-plain { color: var(--ho-danger) !important; }
+.el-button--info.is-plain { color: var(--el-color-info) !important; }
+
+/* link / text 按钮不强制白色，恢复各自主题色 */
+.el-button--primary.is-link,
+.el-button--primary.is-text {
+  color: var(--ho-primary) !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.el-button--success.is-link,
+.el-button--success.is-text {
+  color: var(--ho-success) !important;
+  background: transparent !important;
+}
+
+.el-button--warning.is-link,
+.el-button--warning.is-text {
+  color: var(--ho-warning) !important;
+  background: transparent !important;
+}
+
+.el-button--danger.is-link,
+.el-button--danger.is-text {
+  color: var(--ho-danger) !important;
+  background: transparent !important;
+}
+
+.el-button--info.is-link,
+.el-button--info.is-text {
+  color: var(--el-color-info) !important;
+  background: transparent !important;
+}
+
+.el-button--small {
+  font-size: 12px;
+  border-radius: 6px;
+}
+
+/* ========== Tag 配色 ========== */
+.el-tag {
+  border-radius: 6px;
+}
+
+.el-tag--primary {
+  --el-tag-bg-color: #FFF7ED;
+  --el-tag-border-color: #FDBA7440;
+  --el-tag-text-color: #E8590C;
+}
+
+.el-tag--success {
+  --el-tag-bg-color: #F0FDF4;
+  --el-tag-border-color: #86EFAC40;
+  --el-tag-text-color: #16A34A;
+}
+
+.el-tag--warning {
+  --el-tag-bg-color: #FFFBEB;
+  --el-tag-border-color: #FDE68A40;
+  --el-tag-text-color: #D97706;
+}
+
+.el-tag--danger {
+  --el-tag-bg-color: #FEF2F2;
+  --el-tag-border-color: #FCA5A540;
+  --el-tag-text-color: #DC2626;
+}
+
+.el-tag--info {
+  --el-tag-bg-color: #F5F2F8;
+  --el-tag-border-color: #DDD4E840;
+  --el-tag-text-color: #8A7B9A;
+}
+
+/* dark tags */
+.el-tag.el-tag--dark.el-tag--primary {
+  --el-tag-bg-color: #F97316;
+  --el-tag-border-color: #F97316;
+  --el-tag-text-color: #fff;
+}
+
+.el-tag.el-tag--dark.el-tag--success {
+  --el-tag-bg-color: #16A34A;
+  --el-tag-border-color: #16A34A;
+  --el-tag-text-color: #fff;
+}
+
+.el-tag.el-tag--dark.el-tag--warning {
+  --el-tag-bg-color: #D97706;
+  --el-tag-border-color: #D97706;
+  --el-tag-text-color: #fff;
+}
+
+.el-tag.el-tag--dark.el-tag--danger {
+  --el-tag-bg-color: #DC2626;
+  --el-tag-border-color: #DC2626;
+  --el-tag-text-color: #fff;
+}
+
+/* ========== 对话框 ========== */
+.el-dialog {
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.el-dialog__header {
+  padding: 16px 20px;
+  margin-right: 0;
+  background: #FAF8F5;
+  border-bottom: 1px solid var(--ho-border);
+}
+
+.el-dialog__title {
+  font-weight: 700;
+  color: var(--ho-text);
+}
+
+.el-dialog__body {
+  padding: 20px;
+}
+
+.el-dialog__footer {
+  padding: 12px 20px 16px;
+  background: #FAF8F5;
+  border-top: 1px solid var(--ho-border);
+}
+
+/* ========== 分页器 ========== */
+.el-pagination {
+  padding: 10px 0;
+}
+
+.el-pagination .el-pager li.is-active {
+  background: linear-gradient(90deg, #F97316, #E8590C);
+  color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(249, 115, 22, 0.3);
+}
+
+.el-pagination .el-pager li {
+  border-radius: 8px;
+}
+
+/* ========== Tabs ========== */
+.el-tabs__header {
+  margin-bottom: 12px;
+}
+
+.el-tabs__active-bar {
+  background-color: var(--ho-primary);
+}
+
+.el-tabs__item.is-active {
+  color: var(--ho-primary);
+  font-weight: 600;
+}
+
+/* ========== Menu (Sidebar) ========== */
+.el-menu-item.is-active {
+  color: var(--ho-primary);
+  background: var(--ho-primary-light) !important;
+  font-weight: 600;
+}
+
+.el-menu-item:hover {
+  background: #FAF8F5;
+}
+
+/* ========== Message Box ========== */
+.el-message-box {
+  border-radius: 16px;
+}
+
+/* ========== Notification ========== */
+.el-notification {
+  border-radius: 12px;
+  border: 1px solid var(--ho-border);
+}
+
+/* ========== Checkbox ========== */
+.el-checkbox__input.is-checked .el-checkbox__inner {
+  background-color: var(--ho-primary);
+  border-color: var(--ho-primary);
+}
+
+/* ========== Radio Button 选中态文字 ========== */
+.el-radio-button__original-radio:checked + .el-radio-button__inner {
+  color: #fff !important;
+}
+
+.el-radio-button__original-radio:checked + .el-radio-button__inner span {
+  color: #fff !important;
+}
+
+/* ========== Switch ========== */
+.el-switch.is-checked .el-switch__core {
+  border-color: var(--ho-primary);
+  background-color: var(--ho-primary);
+}
+
+/* ========== 统计卡片通用 ========== */
+.stat-card .el-card__body,
+.summary-card .el-card__body {
+  padding: 16px;
+}
