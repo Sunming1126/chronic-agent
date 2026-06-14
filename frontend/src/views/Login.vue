@@ -19,7 +19,7 @@
           <span>AI 驱动的智慧健康管理</span>
         </div>
 
-        <h1 class="hero-title">随智AI</h1>
+        <h1 class="hero-title">慢病</h1>
         <p class="hero-subtitle">慢病健康管理 · 智能随访 · 精准干预</p>
         <p class="hero-desc">
           融合人工智能与专业医疗知识，为慢病患者提供全生命周期的健康管理服务。实时监测、智能预警、个性化干预方案，让健康管理更高效、更精准。
@@ -73,7 +73,7 @@
               <path d="M19.5 12.572l-7.5 7.428l-7.5-7.428A5 5 0 1 1 12 6.006a5 5 0 1 1 7.5 6.572"/>
             </svg>
           </div>
-          <span class="logo-text">随智AI</span>
+          <span class="logo-text">慢病</span>
         </div>
 
         <!-- 欢迎文字 -->
@@ -154,7 +154,7 @@
       </div>
 
       <div class="form-footer">
-        &copy; 2026 随智AI 慢病健康管理平台. All rights reserved.
+        &copy; 2026copy; 2025-2026 慢性病智能管理平台. All rights reserved.
       </div>
     </div>
   </div>

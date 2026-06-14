@@ -30,7 +30,7 @@ from ..core.llm import create_llm
 from .tools import get_tools_by_names
 from .memory import AgentMemory
 from .prompts import SYSTEM_PROMPT, VOICE_MODE_SUPPLEMENT
-from .intent_router import IntentRouter
+from .intent_router import IntentRouter, HybridIntentRouter
 from .tool_groups import resolve_needed_tool_names, get_skills_context
 
 load_dotenv(override=True)
@@ -83,9 +83,9 @@ class ChronicDiseaseAgent:
         # 初始化LLM
         self.llm = create_llm(streaming=True)
 
-        # ---- 意图路由（纯关键词，<1ms）----
+        # ---- 意图路由（混合：缓存 → LLM 语义分类 → 关键字 fallback）----
         context_messages = self.memory.get_conversation_history(limit=10)
-        intent = IntentRouter().route(message, context_messages=context_messages)
+        intent = HybridIntentRouter().route(message, context_messages=context_messages, role=role)
         self._intent_result = intent  # 供审计日志使用
         groups = intent.groups
 

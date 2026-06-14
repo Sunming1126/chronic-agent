@@ -10,7 +10,7 @@
       <div class="banner-content">
         <div class="banner-left">
           <h1>{{ greeting }}，{{ authStore.name }}</h1>
-          <p class="banner-date">{{ todayStr }} · 随智AI 慢病健康管理平台</p>
+          <p class="banner-date">{{ todayStr }} · 慢病 慢病健康管理平台</p>
         </div>
         <div class="banner-right">
           <div class="banner-stat" v-for="bs in bannerStats" :key="bs.label">

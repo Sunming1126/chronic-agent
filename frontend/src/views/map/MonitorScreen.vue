@@ -2,7 +2,7 @@
   <div class="monitor-screen">
     <!-- Title Bar -->
     <div class="screen-title">
-      <h1>随智AI 慢病数据监控大屏</h1>
+      <h1>慢性病数据监控大屏</h1>
       <div class="title-time">{{ currentTime }}</div>
     </div>
 

@@ -139,9 +139,9 @@ async def lifespan(app: FastAPI):
 
 # 创建FastAPI应用
 app = FastAPI(
-    title=os.getenv("APP_NAME", "随智AI 慢病健康管理平台"),
+    title=os.getenv("APP_NAME", "慢性病智能管理平台"),
     version=os.getenv("APP_VERSION", "2.0.0"),
-    description="随智AI - 基于LangChain的慢病健康管理平台",
+    description="慢性病智能管理平台 - 基于LangChain的AI智能体系统",
     lifespan=lifespan
 )
 
@@ -212,7 +212,7 @@ app.include_router(voice_call_audio_router)
 def read_root():
     """根路径"""
     return {
-        "message": "随智AI 慢病健康管理平台API",
+        "message": "慢性病智能管理平台 API",
         "version": os.getenv("APP_VERSION", "2.0.0"),
         "docs": "/docs",
         "status": "running"

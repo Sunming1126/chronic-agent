@@ -15,11 +15,11 @@ BUCKET = os.getenv("MINIO_BUCKET", "gemr")
 def get_minio_client() -> Minio:
     global _client
     if not _client:
-        endpoint = os.getenv("MINIO_ENDPOINT", "10.10.31.191:9000")
+        endpoint = os.getenv("MINIO_ENDPOINT", "localhost:9000")
         _client = Minio(
             endpoint=endpoint,
-            access_key=os.getenv("MINIO_ACCESS_KEY", "admin"),
-            secret_key=os.getenv("MINIO_SECRET_KEY", "fusiontech"),
+            access_key=os.getenv("MINIO_ACCESS_KEY", "minioadmin"),
+            secret_key=os.getenv("MINIO_SECRET_KEY", "minioadmin"),
             secure=False,
         )
         # 确保 bucket 存在

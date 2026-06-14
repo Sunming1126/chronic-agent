@@ -53,6 +53,9 @@ chroma_db/
 # Playwright MCP
 .playwright-mcp/
 
+# Claude
+.claude/
+
 # Screenshots (root level debug screenshots)
 /*.png
 

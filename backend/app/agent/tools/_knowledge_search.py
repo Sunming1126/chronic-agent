@@ -1,12 +1,41 @@
-"""知识库缓存与搜索辅助函数"""
+"""知识库缓存与搜索辅助函数 — RAG + 传统关键词双引擎"""
 
 import json
 import os
 import re
+import logging
 from typing import Optional, List, Dict, Any
 
 
+logger = logging.getLogger("knowledge_search")
+
 _knowledge_base_cache: Optional[List[Dict[str, Any]]] = None
+
+# ── RAG 全局单例（懒加载）──
+_rag_retriever = None
+
+
+def _get_rag_retriever():
+    """获取 RAG 混合检索器（ChromaDB + BM25），未索引时返回 None"""
+    global _rag_retriever
+    if _rag_retriever is not None:
+        return _rag_retriever if _rag_retriever is not False else None
+
+    try:
+        from app.knowledge.rag.retriever import HybridRetriever
+        retriever = HybridRetriever()
+        if retriever.is_indexed():
+            _rag_retriever = retriever
+            logger.info("[KnowSearch] RAG 引擎已加载 (chunks=%d)", retriever.chunk_count())
+            return retriever
+        else:
+            _rag_retriever = False
+            logger.info("[KnowSearch] ChromaDB 未索引，使用传统关键词引擎")
+            return None
+    except Exception as e:
+        _rag_retriever = False
+        logger.warning("[KnowSearch] RAG 引擎加载失败: %s", e)
+        return None
 
 
 def _load_knowledge_base() -> List[Dict[str, Any]]:
@@ -38,11 +67,22 @@ def _search_knowledge_entries(
     top_k: int = 3,
 ) -> List[Dict[str, Any]]:
     """
-    对知识库进行模糊关键词搜索，返回评分最高的 top_k 条结果。
-
-    评分逻辑：
-    - title 匹配权重 3，keywords 匹配权重 2，content 匹配权重 1，category 匹配权重 2
+    混合知识检索（自动选择引擎）：
+    1. ChromaDB + BM25 RAG 已索引 → 使用 RAG（向量 0.6 + BM25 0.4）
+    2. RAG 未索引 → 回退到传统关键词评分
     """
+    # ── 尝试 RAG 引擎 ──
+    rag = _get_rag_retriever()
+    if rag is not None:
+        try:
+            rag_results = rag.search(query, top_k=top_k)
+            if rag_results:
+                logger.info("[KnowSearch] RAG hits=%d for query='%s'", len(rag_results), query[:30])
+                return rag_results
+        except Exception as e:
+            logger.warning("[KnowSearch] RAG search failed: %s, fallback", e)
+
+    # ── 传统关键词引擎（兜底）──
     entries = _load_knowledge_base()
     if not entries:
         return []

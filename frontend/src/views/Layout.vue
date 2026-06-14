@@ -7,7 +7,7 @@
           <div class="logo-badge">
             <el-icon :size="18" color="#fff"><FirstAidKit /></el-icon>
           </div>
-          <span class="logo-text">随智AI</span>
+          <span class="logo-text">慢病</span>
         </div>
 
         <!-- 一级菜单 -->
